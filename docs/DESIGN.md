@@ -1,0 +1,7 @@
+# Original relief art direction
+
+Rill Relief uses warm stone paper, muted olive, dark serif typography and quiet engraved captions. A broad asymmetrical home statement leads to a relief plate and a four-study archive; the catalogue alternates art and writing, the studio explains the fictional premise, and the instrument pairs an applied diagram with a dark olive draft panel.
+
+The official [Framer STILL Atelier marketplace listing](https://www.framer.com/marketplace/templates/still-atelier/) supplied only the broad concept of warm editorial hierarchy and art-focused portfolio presentation. No template layout, source, art, copy, branding, font, Framer project or license was obtained or copied. Six independently authored SVG graphics include stepped geometric forms, original gradient and shadow combinations and registration marks. Rill is a split field, Midline a raised cross, Square enclosure a nested ring, and Five islands five separate relief-like shapes. These are not photographs of actual objects or illustrations derived from external assets. The computational bench separately generates actual labeled SVG tile geometry from synthetic matrices.
+
+All artwork is original vector source, not a static screenshot of the bench. Native input and numeric/region labels are primary interaction. Responsive CSS wraps navigation and uses explicit minmax grids. No external font, client claim or transaction.
